@@ -6,7 +6,7 @@
 /*   By: joeslain <joeslain@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2021/08/31 18:24:18 by joeslain          #+#    #+#             */
-/*   Updated: 2021/09/02 15:45:19 by joeslain         ###   ########.fr       */
+/*   Updated: 2021/09/03 15:19:06 by joeslain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,10 +16,10 @@ ClapTrap::ClapTrap( void ) : _hitpoints(100), _energy_pts(50), _attack_dmg(20)
 {
 	std::cout << "Default constructor called." << std::endl;
 }
-ClapTrap::ClapTrap(std::string name) : _hitpoints(100), _energy_pts(50), _attack_dmg(20)
+ClapTrap::ClapTrap(std::string name, int _hitpoints, int _energy_pts, int _attack_dmg ) : _hitpoints(_hitpoints), _energy_pts(_energy_pts), _attack_dmg(_attack_dmg)
 {
 	this->_name = name;
-	std::cout << "Name constructor called." << std::endl;
+	std::cout << "ClapTrap constructor called." << std::endl;
 }
 ClapTrap::ClapTrap(ClapTrap const & clp)
 {
@@ -28,7 +28,7 @@ ClapTrap::ClapTrap(ClapTrap const & clp)
 }
 ClapTrap::~ClapTrap( void )
 {
-	std::cout << "Destructor called." << std::endl;
+	std::cout << "ClapTrap destructor called." << std::endl;
 }
 void ClapTrap::attack(std::string const & target)
 {

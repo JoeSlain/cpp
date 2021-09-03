@@ -6,7 +6,7 @@
 /*   By: joeslain <joeslain@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2021/08/31 18:14:12 by joeslain          #+#    #+#             */
-/*   Updated: 2021/09/03 01:10:48 by joeslain         ###   ########.fr       */
+/*   Updated: 2021/09/03 15:17:36 by joeslain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ class ClapTrap {
 
 	public:
 		ClapTrap( void );
-		ClapTrap(std::string name);
+		ClapTrap(std::string name, int _hitpoints, int _energy_pts, int _attack_dmg );
 		ClapTrap(ClapTrap const & clp);
 		~ClapTrap( void );
 		void attack(std::string const & target);
