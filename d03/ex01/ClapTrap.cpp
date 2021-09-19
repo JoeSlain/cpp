@@ -6,7 +6,7 @@
 /*   By: joeslain <joeslain@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2021/08/31 18:24:18 by joeslain          #+#    #+#             */
-/*   Updated: 2021/09/02 15:45:19 by joeslain         ###   ########.fr       */
+/*   Updated: 2021/09/10 17:46:07 by joeslain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -43,4 +43,15 @@ void ClapTrap::beRepaired(unsigned int amount)
 {
 	std::cout << this->_name << " repairs " << amount << " energy points." << std::endl;
 	this->_energy_pts += amount;
+}
+
+ClapTrap &ClapTrap::operator=(ClapTrap const &clp)
+{
+	if (this == &clp)
+		return (*this);
+	this->_name = clp._name;
+	this->_hitpoints = clp._hitpoints;
+	this->_energy_pts = clp._energy_pts;
+	this->_attack_dmg = clp._attack_dmg;
+	return (*this);
 }
