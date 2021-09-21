@@ -1,0 +1,30 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   main.cpp                                           :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: joeslain <joeslain@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2021/09/21 14:04:34 by joeslain          #+#    #+#             */
+/*   Updated: 2021/09/21 17:27:28 by joeslain         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "Dog.hpp"
+#include "Cat.hpp"
+# define SIZE 10
+int main()
+{
+	const Animal *tab[SIZE];
+
+	for (int i = 0; i < SIZE; i++)
+	{
+		if (i % 2)
+			tab[i] = new DOg()
+	}
+
+
+	
+	for (int i = 0; i < SIZE; i++)
+		delete tab[i];
+}
