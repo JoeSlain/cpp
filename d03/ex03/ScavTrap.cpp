@@ -6,7 +6,7 @@
 /*   By: joeslain <joeslain@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2021/09/02 15:38:35 by joeslain          #+#    #+#             */
-/*   Updated: 2021/09/03 01:21:03 by joeslain         ###   ########.fr       */
+/*   Updated: 2021/09/20 16:13:24 by joeslain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,9 +16,8 @@ ScavTrap::ScavTrap( void ) : ClapTrap()
 {
 	std::cout << "ScavTrap default constructor called." << std::endl;
 }
-ScavTrap::ScavTrap(std::string name)
+ScavTrap::ScavTrap(std::string name) : ClapTrap(name)
 {
-	this->_name = name;
 	std::cout << "ScavTrap name constructor called." << std::endl;
 }
 ScavTrap::ScavTrap(ScavTrap const & clp)
@@ -30,10 +29,10 @@ ScavTrap::~ScavTrap( void )
 {
 	std::cout << "ScavTrap destructor called." << std::endl;
 }
-// void ScavTrap::attack(std::string const & target)
-// {
-// 	std::cout << "ScavTrap " << this->_name << " attack " << target << ", causing " << this->_attack_dmg * this->_hitpoints << " points of damage!" << std::endl;
-// }
+void ScavTrap::attack(std::string const & target)
+{
+	std::cout << "ScavTrap " << this->get_name() << " attack " << target << ", causing " << this->_attack_dmg * this->_hitpoints << " points of damage!" << std::endl;
+}
 
 void guardGate()
 {

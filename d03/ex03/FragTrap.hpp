@@ -6,7 +6,7 @@
 /*   By: joeslain <joeslain@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2021/09/02 15:39:06 by joeslain          #+#    #+#             */
-/*   Updated: 2021/09/10 13:24:29 by joeslain         ###   ########.fr       */
+/*   Updated: 2021/09/20 15:00:52 by joeslain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 # define FRAGTRAP_HPP
 #include "ClapTrap.hpp"
 
-class FragTrap : public ClapTrap {
+class FragTrap : public virtual ClapTrap {
 	public:
 		FragTrap( void );
 		FragTrap(std::string name);

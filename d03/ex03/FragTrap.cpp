@@ -6,7 +6,7 @@
 /*   By: joeslain <joeslain@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2021/09/02 15:38:35 by joeslain          #+#    #+#             */
-/*   Updated: 2021/09/10 13:27:09 by joeslain         ###   ########.fr       */
+/*   Updated: 2021/09/20 16:12:16 by joeslain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,6 @@ FragTrap::FragTrap( void ) : ClapTrap()
 }
 FragTrap::FragTrap(std::string name) : ClapTrap(name)
 {
-	this->_name = name;
 	std::cout << "FragTrap name constructor called." << std::endl;
 }
 FragTrap::FragTrap(FragTrap const & clp)
@@ -38,5 +37,5 @@ void FragTrap::highFivesGuys(void)
 
 void FragTrap::attack(std::string const & target)
 {
-	std::cout << "FragTrap " << this->_name << " attack " << target << ", causing " << this->_attack_dmg * this->_hitpoints << " points of damage!" << std::endl;
+	std::cout << "FragTrap " << this->get_name() << " attack " << target << ", causing " << this->_attack_dmg * this->_hitpoints << " points of damage!" << std::endl;
 }

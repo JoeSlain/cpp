@@ -1,0 +1,32 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   DiamondTrap.cpp                                    :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: joeslain <joeslain@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2021/09/10 17:54:47 by joeslain          #+#    #+#             */
+/*   Updated: 2021/09/20 15:04:41 by joeslain         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "DiamondTrap.hpp"
+
+DiamondTrap::DiamondTrap() : FragTrap(), ScavTrap()
+{
+	this->_name = "Default DiamondName";
+	this->_hitpoints = this->~FragTrap_hitpoints;
+	this->_energy_pts = obj._energy_pts;
+	this->_attack_dmg = obj._attack_dmg;
+}
+
+DiamondTrap &DiamondTrap::operator=(DiamondTrap const &obj)
+{
+	if (this == &obj)
+		return (*this);
+	this->_name = obj._name;
+	this->_hitpoints = obj._hitpoints;
+	this->_energy_pts = obj._energy_pts;
+	this->_attack_dmg = obj._attack_dmg;
+	return (*this);
+}

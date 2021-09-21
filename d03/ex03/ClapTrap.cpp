@@ -6,7 +6,7 @@
 /*   By: joeslain <joeslain@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2021/08/31 18:24:18 by joeslain          #+#    #+#             */
-/*   Updated: 2021/09/10 17:46:34 by joeslain         ###   ########.fr       */
+/*   Updated: 2021/09/20 16:36:07 by joeslain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,6 +15,7 @@
 ClapTrap::ClapTrap( void ) : _hitpoints(100), _energy_pts(50), _attack_dmg(20)
 {
 	std::cout << "Default constructor called." << std::endl;
+	this->_name = "Default Clapname";
 }
 ClapTrap::ClapTrap(std::string name) : _hitpoints(100), _energy_pts(50), _attack_dmg(20)
 {
@@ -45,7 +46,17 @@ void ClapTrap::beRepaired(unsigned int amount)
 	this->_energy_pts += amount;
 }
 
-ClapTrap &ClapTrap::operator=(ClapTrap const &clp)
+std::string ClapTrap::get_name( void )
+{
+	return (this->_name);
+}
+
+void ClapTrap::set_name(std::string name)
+{
+	this->_name = name;
+}
+
+ClapTrap &ClapTrap::operator=(const ClapTrap &clp)
 {
 	if (this == &clp)
 		return (*this);
