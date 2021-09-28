@@ -1,4 +1,4 @@
-#include "Bureaucrat.hpp"
+#include "../includes/Bureaucrat.hpp"
 
 /*
 ** ------------------------------- CONSTRUCTOR --------------------------------
@@ -80,6 +80,21 @@ void Bureaucrat::signForm(Form & obj)
 		std::cerr << this->getName() << " cannot sign because " << e.what() << std::endl;
 
 	}
+}
+
+void Bureaucrat::executeForm (Form const & form)
+{
+	try
+	{
+		form.Form::execute(*this);
+		std::cout << this->getName() << " executes " << form.getName() << std::endl;
+		form.execute(*this);
+	}
+	catch(const std::exception& e)
+	{
+		std::cerr << e.what() << '\n';
+	}
+	
 }
 /*
 ** --------------------------------- ACCESSOR ---------------------------------

@@ -3,17 +3,21 @@
 
 # include <iostream>
 # include <string>
+# include "Form.hpp"
 
-class RobotomyRequestForm
+class RobotomyRequestForm : public Form
 {
 
 	public:
 
 		RobotomyRequestForm();
 		RobotomyRequestForm( RobotomyRequestForm const & src );
+		RobotomyRequestForm(std::string target);
 		virtual ~RobotomyRequestForm();
 
-		void action();
+		void action() const;
+		virtual void execute (Bureaucrat const & executor) const;
+		virtual std::string getTarget();
 		RobotomyRequestForm &		operator=( RobotomyRequestForm const & rhs );
 
 	private:

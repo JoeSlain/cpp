@@ -16,7 +16,9 @@ class  ShrubberyCreationForm : public Form
 		ShrubberyCreationForm(std::string target);
 		virtual ~ ShrubberyCreationForm();
 
-		void action();
+		void action() const;
+		virtual void execute (Bureaucrat const & executor) const;
+		virtual std::string getTarget();
 		ShrubberyCreationForm &		operator=(  ShrubberyCreationForm const & rhs );
 
 	private:

@@ -36,6 +36,7 @@ class Bureaucrat
 		~Bureaucrat();
 
 		std::string const  & getName() const;
+		void executeForm (Form const & form);
 		int const  & getGrade() const;
 		void increment();
 		void decrement();

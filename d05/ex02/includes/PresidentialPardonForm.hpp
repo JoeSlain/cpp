@@ -3,18 +3,22 @@
 
 # include <iostream>
 # include <string>
+# include "Form.hpp"
 
-class PresidentialPardonForm
+class PresidentialPardonForm : public Form
 {
 
 	public:
 
 		PresidentialPardonForm();
 		PresidentialPardonForm( PresidentialPardonForm const & src );
+		PresidentialPardonForm(std::string target);
 		virtual ~PresidentialPardonForm();
 
 
-		void action();
+		void action() const;
+		virtual void execute (Bureaucrat const & executor) const;
+		virtual std::string getTarget();
 		PresidentialPardonForm &		operator=( PresidentialPardonForm const & rhs );
 
 	private:

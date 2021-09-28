@@ -28,18 +28,28 @@ class Form
 			}
 	};
 
+	class FormNotSignedException : public std::exception
+	{
+		public:
+			virtual const char* what() const throw()
+			{
+				return ("Form not signed.");
+			}
+	};
+
 	public:
 
 		Form();
 		Form( Form const & src );
-		Form( std::string name, int grade, int exec_grade );
+		Form( std::string name, int grade, int gradeToExec );
 		virtual ~Form();
 
 		std::string const  & getName() const;
 		int const  & getGrade() const;
 		bool const & getState() const;
 		void beSigned(Bureaucrat & obj);
-		void execute (Bureaucrat const & executor) const; 
+		virtual void execute (Bureaucrat const & executor) const;
+		virtual std::string getTarget() = 0;
 
 		Form &		operator=( Form const & rhs );
 
@@ -48,6 +58,7 @@ class Form
 		bool _state;
 		int _requiredGrade;
 		int _gradeToExec;
+		std::string _target;
 };
 
 std::ostream &			operator<<( std::ostream & o, Form const & i );
