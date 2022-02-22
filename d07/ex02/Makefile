@@ -1,2 +1,2 @@
 all:
-	clang++ -g -Wall -Werror -Wextra main.cpp
+	clang++ -g -Wall -std=c++98 -Werror -Wextra main.cpp

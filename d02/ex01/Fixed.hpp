@@ -6,7 +6,7 @@
 /*   By: joeslain <joeslain@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2021/08/28 21:01:40 by joeslain          #+#    #+#             */
-/*   Updated: 2021/08/31 16:19:53 by joeslain         ###   ########.fr       */
+/*   Updated: 2022/02/18 14:03:53 by joeslain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,7 +30,7 @@ class Fixed {
 		int toInt(void) const;
 	private:
 		int _n;
-		const int	_bits = 8;
+		static const int	_bits = 8;
 };
 std::ostream & operator<<( std::ostream & o, Fixed const & instance);
 #endif

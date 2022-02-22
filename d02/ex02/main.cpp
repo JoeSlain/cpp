@@ -6,7 +6,7 @@
 /*   By: joeslain <joeslain@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2021/08/30 18:37:19 by joeslain          #+#    #+#             */
-/*   Updated: 2021/08/31 17:07:37 by joeslain         ###   ########.fr       */
+/*   Updated: 2022/02/20 12:51:28 by joeslain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,7 @@
 
 int main(void) {
 	Fixed a;
-	Fixed const b(Fixed(5.05f) * Fixed(2));
+	Fixed b(Fixed(5.05f) * Fixed(2));
 	std::cout << a << std::endl;
 	std::cout << ++a << std::endl;
 	std::cout << a << std::endl;

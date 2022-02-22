@@ -1,0 +1,26 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   Point.hpp                                          :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: joeslain <joeslain@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2022/02/20 13:03:10 by joeslain          #+#    #+#             */
+/*   Updated: 2022/02/20 13:05:14 by joeslain         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#ifndef POINT_HPP
+# define POINT_HPP
+#include "Fixed.hpp"
+
+class Point{
+	private:
+	Fixed x;
+	Fixed y;
+
+	public:
+	Point()	
+}
+
+#endif

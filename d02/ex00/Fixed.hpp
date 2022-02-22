@@ -6,7 +6,7 @@
 /*   By: joeslain <joeslain@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2021/08/28 21:01:40 by joeslain          #+#    #+#             */
-/*   Updated: 2021/08/28 21:09:18 by joeslain         ###   ########.fr       */
+/*   Updated: 2022/02/18 14:02:15 by joeslain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,5 +21,5 @@ class Fixed {
 		void setRawBits(int const raw);
 	private:
 		int _n;
-		const int	_bits = 8;
+		static const int	_bits = 8;
 };
