@@ -6,7 +6,7 @@
 /*   By: joeslain <joeslain@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2021/09/22 13:41:39 by joeslain          #+#    #+#             */
-/*   Updated: 2021/09/23 14:15:41 by joeslain         ###   ########.fr       */
+/*   Updated: 2022/02/24 17:28:37 by joeslain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,6 +22,7 @@ Cure::Cure()
 
 Cure::Cure( const Cure & src )
 {
+	*this = src;
 }
 
 

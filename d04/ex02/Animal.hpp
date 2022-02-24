@@ -6,7 +6,7 @@
 /*   By: joeslain <joeslain@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2021/09/21 14:11:14 by joeslain          #+#    #+#             */
-/*   Updated: 2021/09/22 00:42:37 by joeslain         ###   ########.fr       */
+/*   Updated: 2022/02/24 16:12:44 by joeslain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,6 @@ class Animal
 
 	public:
 
-		Animal();
 		Animal( Animal const & src );
 		virtual ~Animal();
 
@@ -31,6 +30,7 @@ class Animal
 		Animal &		operator=( Animal const & rhs );
 
 	protected:
+		Animal();
 		std::string type;
 };
 
