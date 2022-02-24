@@ -32,7 +32,7 @@ class Form
 
 		Form();
 		Form( Form const & src );
-		Form( std::string name, int grade );
+		Form( std::string name, int sign_grade, int exec_grade );
 		~Form();
 
 		std::string const  & getName() const;
@@ -43,9 +43,10 @@ class Form
 		Form &		operator=( Form const & rhs );
 
 	private:
-		std::string _name;
+		const std::string _name;
 		bool _state;
-		int _requiredGrade;
+		const int _sign_grade;
+		const int _exec_grade;
 };
 
 std::ostream &			operator<<( std::ostream & o, Form const & i );
