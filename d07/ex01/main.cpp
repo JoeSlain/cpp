@@ -6,31 +6,40 @@
 /*   By: joeslain <joeslain@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2021/09/30 00:51:04 by joeslain          #+#    #+#             */
-/*   Updated: 2021/09/30 01:09:55 by joeslain         ###   ########.fr       */
+/*   Updated: 2022/02/27 20:17:16 by joeslain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "iter.hpp"
+#include <iostream>
+#include <string>
+#include <cstdlib>
 
-void inc(int &a)
+
+template<typename T>
+void	iter(T *a, size_t b, void (*c)(T &))
 {
-	a++;
+	for (size_t i = 0; i < b; i++)
+		c(a[i]);
 }
 
-void inc2(char &a)
+template<typename T>
+void	DispColorVar(T &c)
 {
-	a++;
+	std::cout << "\e[91m" << c << "\e[m";
 }
 
-int main()
+int		main(void)
 {
-	int arr[9] = {1, 2, 3, 4, 5, 6, 7, 8, 9};
-	char arr2[] = "Hello";
-	iter(arr, 9, inc);
-	iter(arr2, 9, inc2);
-	for (int i = 0; i < 9; i++)
-		std::cout << arr[i] << std::endl;
+	std::string	str = "Hello";
+	char	array[][10] = {"First\n", "Second\n", "Third\n", "Lol\n"};
+	int		ints[] = {1, 2, 3, 4, 5, 6, 7, 8, 9, 42};
 
-	for (size_t i = 0; i < strlen(arr2); i++)
-		std::cout << arr2[i] << std::endl;
+	iter(str.c_str(), str.length(), &DispColorVar); std::cout << std::endl;
+std::cout << std::endl;
+	iter(array, sizeof(array) / sizeof(*array), &DispColorVar);
+std::cout << std::endl;
+	iter(ints, sizeof(ints) / sizeof(*ints), &DispColorVar);
+std::cout << std::endl;
+	return (0);
 }

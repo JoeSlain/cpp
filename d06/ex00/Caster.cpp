@@ -6,7 +6,7 @@
 /*   By: joeslain <joeslain@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2021/09/27 14:56:22 by joeslain          #+#    #+#             */
-/*   Updated: 2021/09/28 18:14:55 by joeslain         ###   ########.fr       */
+/*   Updated: 2022/02/25 14:52:00 by joeslain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -110,7 +110,7 @@ void Caster::toChar(char const *arg)
 	i = atoi(arg);
 	if ((!i && strcmp("0", arg)) || i < CHAR_MIN || i > CHAR_MAX)
 	{
-		std::cout << "Impossible" << std::endl;
+		std::cout << "impossible" << std::endl;
 		return ;
 	}
 	if (isprint(static_cast<char>(i)))
