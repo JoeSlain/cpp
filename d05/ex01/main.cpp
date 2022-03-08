@@ -6,7 +6,7 @@
 /*   By: joeslain <joeslain@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2021/09/23 16:17:49 by joeslain          #+#    #+#             */
-/*   Updated: 2022/03/07 15:36:51 by joeslain         ###   ########.fr       */
+/*   Updated: 2022/03/07 16:25:03 by joeslain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,4 +22,5 @@ int main()
 	std::cout << formTest << std::endl;
 	BureauTest.signForm(formTest);
 	BureauTest.signForm(formTest2);
+
 }
